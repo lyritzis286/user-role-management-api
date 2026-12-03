@@ -20,7 +20,8 @@ export const createUserSchema = z.object({
   lastname: z.string().optional(),
   email: z.email().optional(),
   address: addressSchema.optional(),
-  phone: phoneSchema.optional(),
+  // phone: phoneSchema.optional(),
+  phone: z.array(phoneSchema.optional()),
   roles: z.array(z.string()).optional(),
 });
 
